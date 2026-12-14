@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 4th year student in Data & AI @ EFREI Paris<br>🔗 Check my LinkedIn profile to learn more about me ! 
+💻 5th year student in Data & AI @ EFREI Paris<br>🔗 Check my LinkedIn profile to learn more about me ! 
 
 
 ## 🌐 Socials:
